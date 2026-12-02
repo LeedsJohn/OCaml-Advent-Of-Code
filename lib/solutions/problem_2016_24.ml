@@ -1,7 +1,7 @@
 open! Core
-open Helpers
+(*= open Helpers
 
-module Position : sig
+ module Position : sig
   type t = private int [@@deriving compare, sexp]
 
   include Comparator.S with type t := t
@@ -129,17 +129,17 @@ end = struct
         (neighbors : int Map.M(Coordinate).t Map.M(Coordinate).t)
           (goal_positions : Coordinate.t Map.M(Char).t)]
   ;;
-end
+end *)
 
-let part1 s =
-  let board = Board.parse s in
+let part1 _ = failwith "unimplemented"
+(*= let board = Board.parse s in
   Board.debug_print board;
-  ""
-;;
+  "" 
+;; *)
 
 let part2 _ = raise_s [%message "unimplemented"]
 
-let%expect_test "parsing" =
+(*= let%expect_test "parsing" =
   let board =
     Board.parse
       {|###########
@@ -150,4 +150,4 @@ let%expect_test "parsing" =
   in
   Board.debug_print board;
   [%expect {| |}]
-;;
+;; *)
