@@ -13,6 +13,7 @@ val make : x:int -> y:int -> t
 val origin : t
 
 val distance : t -> t -> int
+val negate : t -> t
 val add : t -> t -> t
 val sub : t -> t -> t
 val scale_down : t -> t
@@ -20,7 +21,6 @@ val scale : t -> int -> t
 val neighbors : t -> t list
 val rotate_right : t -> t
 val rotate_left : t -> t
-val turn_around : t -> t
 val offsets : t list
 val neighbors8 : t -> t list
 val offsets8 : t list

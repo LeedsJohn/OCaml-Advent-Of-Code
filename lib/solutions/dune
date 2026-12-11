@@ -1,6 +1,6 @@
 (library
  (name solutions)
- (libraries core helpers zarith)
+ (libraries core helpers helpers2 zarith)
  (preprocess
   (pps ppx_jane))
  (inline_tests))

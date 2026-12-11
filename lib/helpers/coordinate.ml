@@ -12,11 +12,11 @@ let x (x, _y) = x
 let y (_x, y) = y
 let xy = Fn.id
 let origin = 0, 0
+let negate (x, y) = -x, -y
 let distance (x1, y1) (x2, y2) = Int.abs (x1 - x2) + Int.abs (y1 - y2)
 let neighbors (x, y) = [ x + 1, y; x - 1, y; x, y + 1; x, y - 1 ]
 let rotate_right (x, y) = -y, x
 let rotate_left t = rotate_right t |> rotate_right |> rotate_right
-let turn_around t = rotate_right t |> rotate_right
 let offsets = neighbors (0, 0)
 
 let neighbors8 (x, y) =

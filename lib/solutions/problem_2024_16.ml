@@ -95,7 +95,7 @@ let part2 s =
             |> Option.value ~default:1000000
           in
           let n2 =
-            Hashtbl.find distances_from_end (pos, Coordinate.turn_around dir)
+            Hashtbl.find distances_from_end (pos, Coordinate.negate dir)
             |> Option.value ~default:1000000
           in
           n1 + n2 = best_score))
