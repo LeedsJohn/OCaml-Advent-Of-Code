@@ -2,7 +2,7 @@ open! Core
 
 let get_fname ~tag ~day ~year ~extension =
   let day_string = if day < 10 then "0" ^ Int.to_string day else Int.to_string day in
-  [%string "lib/solutions/problem_%{Int.to_string year}_%{day_string}%{tag}%{extension}"]
+  [%string "solutions/problem_%{Int.to_string year}_%{day_string}%{tag}%{extension}"]
 ;;
 
 let make_mli ~day ~year ~tag =
